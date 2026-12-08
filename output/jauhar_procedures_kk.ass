@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,68,&H000AD6FF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,90,90,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.11,0:00:02.31,K,,0,0,0,,{\fad(120,120)}{\kf51}Бүгінгі {\kf36}күнді {\kf14}де {\kf36}сәтті {\kf65}аяқтадық.
+Dialogue: 0,0:00:02.41,0:00:04.25,K,,0,0,0,,{\fad(120,120)}{\kf31}Бүгін {\kf31}бізде {\kf37}болған {\kf80}процедуралар:
+Dialogue: 0,0:00:04.37,0:00:06.19,K,,0,0,0,,{\fad(120,120)}{\kf74}итальяндық {\kf104}препараттармен
+Dialogue: 0,0:00:06.31,0:00:08.17,K,,0,0,0,,{\fad(120,120)}{\kf68}«Королевский {\kf51}коктейль» {\kf63}процедурасы
+Dialogue: 0,0:00:08.29,0:00:11.17,K,,0,0,0,,{\fad(120,120)}{\kf34}және {\kf52}ботокс {\kf60}фулфейс {\kf120}процедуралары.
+Dialogue: 0,0:00:11.19,0:00:13.04,K,,0,0,0,,{\fad(120,120)}{\kf90}Процедураны {\kf57}аяқтап,
+Dialogue: 0,0:00:13.74,0:00:15.81,K,,0,0,0,,{\fad(120,120)}{\kf27}жақсы {\kf64}көңіл-күймен {\kf27}шығып {\kf21}бара {\kf48}жатырмын.
+Dialogue: 0,0:00:15.87,0:00:19.85,K,,0,0,0,,{\fad(120,120)}{\kf44}Және {\kf77}қыздар, {\kf66}арнайы {\kf164}сертификаттарға {\kf22}да
+Dialogue: 0,0:00:19.97,0:00:21.68,K,,0,0,0,,{\fad(120,120)}{\kf84}жазылып {\kf60}алып,
+Dialogue: 0,0:00:22.33,0:00:24.17,K,,0,0,0,,{\fad(120,120)}{\kf67}жақындарыңызға {\kf62}сыйласаңыздар {\kf10}да {\kf33}болады.
+Dialogue: 0,0:00:24.29,0:00:27.76,K,,0,0,0,,{\fad(120,120)}{\kf32}Және {\kf80}электронды {\kf40}түрде {\kf16}де {\kf72}жіберетін {\kf64}боламын.
