@@ -7,7 +7,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,MontSub300,44,&H00F2F8FF,&H00FFFFFF,&H404A2D6B,&H00000000,0,0,0,0,100,100,0.5,0,1,1.6,0,2,110,110,250,1
+Style: Sub,MontSub300,54,&H00F2F8FF,&H00FFFFFF,&H404A2D6B,&H00000000,0,0,0,0,100,100,0.5,0,1,1.6,0,2,80,80,250,1
 Style: Serif,CormorantSub400i,46,&H00F2F8FF,&H00FFFFFF,&H704A2D6B,&H00000000,0,0,0,0,100,100,1,0,1,1.2,0,7,0,0,0,1
 Style: Small,MontSub500,24,&H00F2F8FF,&H00FFFFFF,&H704A2D6B,&H00000000,0,0,0,0,100,100,5,0,1,1,0,7,0,0,0,1
 Style: Draw,MontSub300,20,&H00F2F8FF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
