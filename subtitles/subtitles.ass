@@ -1,0 +1,74 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter ExtraBold,86,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,1,6,4,2,90,90,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.56,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Бұл{\c&HFFFFFF&} менің еңбек кітапшам.
+Dialogue: 0,0:00:00.56,0:00:00.90,Cap,,0,0,0,,Бұл {\c&H4DD8FF&}менің{\c&HFFFFFF&} еңбек кітапшам.
+Dialogue: 0,0:00:00.90,0:00:01.20,Cap,,0,0,0,,Бұл менің {\c&H4DD8FF&}еңбек{\c&HFFFFFF&} кітапшам.
+Dialogue: 0,0:00:01.20,0:00:01.84,Cap,,0,0,0,,Бұл менің еңбек {\c&H4DD8FF&}кітапшам.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.84,0:00:03.00,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Декреттік{\c&HFFFFFF&} демалысым аяқталып,
+Dialogue: 0,0:00:03.00,0:00:03.66,Cap,,0,0,0,,Декреттік {\c&H4DD8FF&}демалысым{\c&HFFFFFF&} аяқталып,
+Dialogue: 0,0:00:03.66,0:00:04.40,Cap,,0,0,0,,Декреттік демалысым {\c&H4DD8FF&}аяқталып,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.40,0:00:05.10,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}кешегі{\c&HFFFFFF&} күні барып
+Dialogue: 0,0:00:05.10,0:00:05.45,Cap,,0,0,0,,кешегі {\c&H4DD8FF&}күні{\c&HFFFFFF&} барып
+Dialogue: 0,0:00:05.45,0:00:05.78,Cap,,0,0,0,,кешегі күні {\c&H4DD8FF&}барып{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.78,0:00:06.86,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}еңбек{\c&HFFFFFF&} кітапшамды
+Dialogue: 0,0:00:06.86,0:00:07.36,Cap,,0,0,0,,еңбек {\c&H4DD8FF&}кітапшамды{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.36,0:00:07.54,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}алып{\c&HFFFFFF&} кеттім.
+Dialogue: 0,0:00:07.54,0:00:08.68,Cap,,0,0,0,,алып {\c&H4DD8FF&}кеттім.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.68,0:00:09.58,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Мен{\c&HFFFFFF&} осы салада оқыдым,
+Dialogue: 0,0:00:09.58,0:00:09.82,Cap,,0,0,0,,Мен {\c&H4DD8FF&}осы{\c&HFFFFFF&} салада оқыдым,
+Dialogue: 0,0:00:09.82,0:00:10.22,Cap,,0,0,0,,Мен осы {\c&H4DD8FF&}салада{\c&HFFFFFF&} оқыдым,
+Dialogue: 0,0:00:10.22,0:00:10.70,Cap,,0,0,0,,Мен осы салада {\c&H4DD8FF&}оқыдым,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.70,0:00:10.98,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}жоғары{\c&HFFFFFF&} оқуда да.
+Dialogue: 0,0:00:10.98,0:00:11.46,Cap,,0,0,0,,жоғары {\c&H4DD8FF&}оқуда{\c&HFFFFFF&} да.
+Dialogue: 0,0:00:11.46,0:00:11.76,Cap,,0,0,0,,жоғары оқуда {\c&H4DD8FF&}да.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.76,0:00:12.32,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Енді{\c&HFFFFFF&} осы саламда
+Dialogue: 0,0:00:12.32,0:00:13.00,Cap,,0,0,0,,Енді {\c&H4DD8FF&}осы{\c&HFFFFFF&} саламда
+Dialogue: 0,0:00:13.00,0:00:13.62,Cap,,0,0,0,,Енді осы {\c&H4DD8FF&}саламда{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.62,0:00:14.16,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}қазір{\c&HFFFFFF&} даму үстіндемін.
+Dialogue: 0,0:00:14.16,0:00:14.46,Cap,,0,0,0,,қазір {\c&H4DD8FF&}даму{\c&HFFFFFF&} үстіндемін.
+Dialogue: 0,0:00:14.46,0:00:15.08,Cap,,0,0,0,,қазір даму {\c&H4DD8FF&}үстіндемін.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.08,0:00:15.66,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Жұмыс{\c&HFFFFFF&} жасап,
+Dialogue: 0,0:00:15.66,0:00:16.18,Cap,,0,0,0,,Жұмыс {\c&H4DD8FF&}жасап,{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.18,0:00:16.60,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}өз{\c&HFFFFFF&} кабинетімде,
+Dialogue: 0,0:00:16.60,0:00:17.40,Cap,,0,0,0,,өз {\c&H4DD8FF&}кабинетімде,{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.40,0:00:17.54,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}өз{\c&HFFFFFF&} пациенттерімді
+Dialogue: 0,0:00:17.54,0:00:18.34,Cap,,0,0,0,,өз {\c&H4DD8FF&}пациенттерімді{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.34,0:00:19.50,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}жақсы{\c&HFFFFFF&} уақыттарда
+Dialogue: 0,0:00:19.50,0:00:20.12,Cap,,0,0,0,,жақсы {\c&H4DD8FF&}уақыттарда{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.12,0:00:20.98,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}қабылдағандықтан,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.98,0:00:21.56,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}маған{\c&HFFFFFF&} бұл жұмысым
+Dialogue: 0,0:00:21.56,0:00:21.72,Cap,,0,0,0,,маған {\c&H4DD8FF&}бұл{\c&HFFFFFF&} жұмысым
+Dialogue: 0,0:00:21.72,0:00:22.14,Cap,,0,0,0,,маған бұл {\c&H4DD8FF&}жұмысым{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.14,0:00:22.38,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}өте{\c&HFFFFFF&} ыңғайлы.
+Dialogue: 0,0:00:22.38,0:00:22.96,Cap,,0,0,0,,өте {\c&H4DD8FF&}ыңғайлы.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.96,0:00:23.82,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Сондықтан{\c&HFFFFFF&} барып,
+Dialogue: 0,0:00:23.82,0:00:23.98,Cap,,0,0,0,,Сондықтан {\c&H4DD8FF&}барып,{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.98,0:00:24.38,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}еңбек{\c&HFFFFFF&} кітапшамды
+Dialogue: 0,0:00:24.38,0:00:25.04,Cap,,0,0,0,,еңбек {\c&H4DD8FF&}кітапшамды{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.04,0:00:25.74,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}алдыңғы{\c&HFFFFFF&} жұмыс жасаған
+Dialogue: 0,0:00:25.74,0:00:26.00,Cap,,0,0,0,,алдыңғы {\c&H4DD8FF&}жұмыс{\c&HFFFFFF&} жасаған
+Dialogue: 0,0:00:26.00,0:00:26.44,Cap,,0,0,0,,алдыңғы жұмыс {\c&H4DD8FF&}жасаған{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.44,0:00:26.86,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}жерімнен{\c&HFFFFFF&} алып кеттім.
+Dialogue: 0,0:00:26.86,0:00:27.10,Cap,,0,0,0,,жерімнен {\c&H4DD8FF&}алып{\c&HFFFFFF&} кеттім.
+Dialogue: 0,0:00:27.10,0:00:27.88,Cap,,0,0,0,,жерімнен алып {\c&H4DD8FF&}кеттім.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.92,0:00:29.68,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Қазір{\c&HFFFFFF&} жұмысқа келдім.
+Dialogue: 0,0:00:29.68,0:00:30.10,Cap,,0,0,0,,Қазір {\c&H4DD8FF&}жұмысқа{\c&HFFFFFF&} келдім.
+Dialogue: 0,0:00:30.10,0:00:30.52,Cap,,0,0,0,,Қазір жұмысқа {\c&H4DD8FF&}келдім.{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.52,0:00:30.80,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}Енді{\c&HFFFFFF&} әрі қарай
+Dialogue: 0,0:00:30.80,0:00:31.14,Cap,,0,0,0,,Енді {\c&H4DD8FF&}әрі{\c&HFFFFFF&} қарай
+Dialogue: 0,0:00:31.14,0:00:31.58,Cap,,0,0,0,,Енді әрі {\c&H4DD8FF&}қарай{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.58,0:00:32.76,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}пациенттерімді{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.76,0:00:33.34,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}қабылдауға{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.34,0:00:34.44,Cap,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H4DD8FF&}дайындалуым{\c&HFFFFFF&} қажет.
+Dialogue: 0,0:00:34.44,0:00:35.68,Cap,,0,0,0,,дайындалуым {\c&H4DD8FF&}қажет.{\c&HFFFFFF&}
