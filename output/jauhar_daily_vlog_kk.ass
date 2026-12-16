@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,70,&H008B4FFF,&H00FFFFFF,&H002B1E3B,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,90,90,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.44,K,,0,0,0,,{\fad(120,120)}{\kf79}Қайырлы {\kf49}күн!
+Dialogue: 0,0:00:01.44,0:00:02.70,K,,0,0,0,,{\fad(120,120)}{\kf71}Халдарыңыз {\kf45}қалай?
+Dialogue: 0,0:00:02.82,0:00:05.30,K,,0,0,0,,{\fad(120,120)}{\kf46}Бүгінгі {\kf40}мереке {\kf34}құтты {\kf40}болсын {\kf68}баршаңызға!
+Dialogue: 0,0:00:06.10,0:00:08.54,K,,0,0,0,,{\fad(120,120)}{\kf41}Бүгін {\kf48}негізі {\kf54}демалыс {\kf41}күнге {\kf41}орай,
+Dialogue: 0,0:00:08.58,0:00:10.95,K,,0,0,0,,{\fad(120,120)}{\kf86}балалармен {\kf39}үйде {\kf93}болатынбыз.
+Dialogue: 0,0:00:11.10,0:00:13.50,K,,0,0,0,,{\fad(120,120)}{\kf36}Бүгін {\kf60}пациентім {\kf48}алыстан {\kf36}келіп {\kf42}жатыр.
+Dialogue: 0,0:00:13.60,0:00:16.38,K,,0,0,0,,{\fad(120,120)}{\kf116}Сондықтан {\kf70}сағат {\kf70}екіде
+Dialogue: 0,0:00:16.38,0:00:19.45,K,,0,0,0,,{\fad(120,120)}{\kf91}пациентіме {\kf58}баруға {\kf42}тура {\kf50}келіп {\kf42}тұр.
+Dialogue: 0,0:00:20.14,0:00:22.58,K,,0,0,0,,{\fad(120,120)}{\kf52}Қазір {\kf52}соған {\kf121}препараттарды
+Dialogue: 0,0:00:22.58,0:00:24.34,K,,0,0,0,,{\fad(120,120)}{\kf31}алып {\kf37}кетіп {\kf31}бара {\kf62}жатырмын.
+Dialogue: 0,0:00:24.40,0:00:28.10,K,,0,0,0,,{\fad(120,120)}{\kf85}Демалыс {\kf117}күндеріңіз {\kf64}жақсы {\kf74}өтсін!
