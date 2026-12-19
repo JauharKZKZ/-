@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;font-family:Inter,sans-serif;color:#fff;background:transparent;overflow:hidden}
+.glass{background:rgba(14,32,60,.55);border:2px solid rgba(255,255,255,.35);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+#top{position:absolute;top:150px;left:0;right:0;display:flex;flex-direction:column;align-items:center}
+.tag{font-size:28px;letter-spacing:7px;font-weight:700;text-transform:uppercase;padding:12px 30px;border-radius:60px}
+h1{margin-top:22px;font-size:96px;line-height:1;font-weight:900;text-align:center;text-shadow:0 4px 24px rgba(0,0,0,.6),0 0 2px rgba(0,0,0,.5)}
+h1 span{color:#cfeaff}
+#bot{position:absolute;left:60px;right:60px;bottom:150px}
+.steps{border-radius:40px;padding:30px 40px;display:flex;align-items:center;gap:30px}
+.steps .num{font-size:120px;font-weight:900;line-height:1;color:#fff}
+.steps .r{flex:1}
+.steps .lbl{font-size:30px;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.9}
+.bar{margin-top:14px;height:20px;border-radius:20px;background:rgba(255,255,255,.22);overflow:hidden}
+.bar i{display:block;height:100%;width:78%;background:linear-gradient(90deg,#7fd0ff,#fff);border-radius:20px}
+.bt{margin-top:8px;font-size:24px;opacity:.85;text-align:right}
+.row{margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.c{border-radius:30px;padding:20px 10px;text-align:center}
+.c svg{width:44px;height:44px}
+.c .v{font-size:44px;font-weight:800;margin-top:6px;white-space:nowrap}
+.c .v small{font-size:24px;font-weight:600;opacity:.85}
+.c .k{font-size:22px;opacity:.85;margin-top:2px}
+.mood{margin-top:20px;border-radius:30px;padding:20px 30px;display:flex;align-items:center;gap:22px;background:rgba(60,45,10,.5);border-color:rgba(255,220,140,.6)}
+.mood .t{font-size:32px;font-weight:800}.mood .s{font-size:26px;opacity:.95}
+body.top #bot,body.bot #top{display:none}
+</style></head><body class="__P__">
+<div id="top"><div class="tag glass">❄ Демалыс күнінің таңы</div><h1>Қарлы <span>Дендропарк</span></h1></div>
+<div id="bot">
+ <div class="steps glass"><div class="num">7 500+</div><div class="r"><div class="lbl">қадам бүгін</div><div class="bar"><i></i></div><div class="bt">мақсат: 10 000</div></div></div>
+ <div class="row">
+  <div class="c glass"><svg viewBox="0 0 24 24" fill="none" stroke="#cfeaff" stroke-width="2" stroke-linecap="round"><path d="M12 22s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div class="v">5,5<small> км</small></div><div class="k">қашықтық</div></div>
+  <div class="c glass"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc58a" stroke-width="2" stroke-linecap="round"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2.5 1.5-4 2-6 1 1.5 2 2 3 2 0-3-1-5 0-7z"/></svg><div class="v">300<small> ккал</small></div><div class="k">жағылды</div></div>
+  <div class="c glass"><svg viewBox="0 0 24 24" fill="none" stroke="#cfeaff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="v">1<small> сағ</small></div><div class="k">серуен</div></div>
+  <div class="c glass"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 3 3-3M9 20l3-3 3 3"/></svg><div class="v">−8°</div><div class="k">аяз</div></div>
+ </div>
+ <div class="mood glass"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#ffd678" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><div><div class="t">Көңіл күй: 100%</div><div class="s">Демалысты дұрыс бастадым!</div></div></div>
+</div></body></html>
