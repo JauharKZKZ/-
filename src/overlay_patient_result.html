@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;background:transparent;}
+  body{width:1080px;height:520px;position:relative;overflow:hidden;font-family:'Inter',sans-serif;}
+  .pill{position:absolute;top:96px;left:50%;height:88px;border-radius:44px;background:#FFCF00;
+    display:flex;align-items:center;gap:18px;padding:0 42px;transform:translateX(-50%);
+    font-weight:700;font-size:36px;color:#111;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+  .pill svg{width:40px;height:40px}
+  .bar{position:absolute;left:70px;top:86px;width:940px;height:96px;border-radius:26px;background:#FFCF00;
+    display:flex;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+  .bar .ic{margin-left:30px;width:58px;height:58px;border-radius:12px;background:#111;display:flex;align-items:center;justify-content:center}
+  .bar .ic svg{width:30px;height:30px}
+  .bar .tt{margin-left:20px;font-weight:800;font-size:40px;color:#111;letter-spacing:.5px}
+  .bar .br{margin-left:auto;margin-right:32px;text-align:right;font-weight:700;font-size:15px;letter-spacing:3.5px;line-height:21px;color:#222}
+  .cards{position:absolute;left:70px;top:201px;width:940px;display:flex;gap:20px}
+  .card{flex:1;height:166px;box-sizing:border-box;border:2px solid #FFCF00;border-radius:22px;
+    background:rgba(20,20,20,.72);padding:22px 24px;color:#fff}
+  .card .n{font-weight:800;font-size:36px;color:#FFCF00;line-height:40px;height:40px}
+  .card .n svg{width:34px;height:34px}
+  .card .l{margin-top:12px;font-weight:700;font-size:26px;line-height:33px}
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+const Y='#FFCF00';
+const ICON={
+  check:`<svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.3l3 3 6-6.3"/></svg>`,
+  drop:`<svg viewBox="0 0 24 24" fill="none" stroke="${Y}" stroke-width="2.4" stroke-linejoin="round"><path d="M12 3c3 4 6 7.2 6 10.6A6 6 0 0 1 6 13.6C6 10.2 9 7 12 3z"/></svg>`,
+  sparkle:`<svg viewBox="0 0 24 24" fill="${Y}"><path d="M12 1.5c.6 5.2 2.3 8.4 10.5 10.5-8.2 2.1-9.9 5.3-10.5 10.5-.6-5.2-2.3-8.4-10.5-10.5C9.7 9.9 11.4 6.7 12 1.5z"/></svg>`,
+  face:`<svg viewBox="0 0 24 24" fill="none" stroke="${Y}" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M8.3 14.6c2 2 5.4 2 7.4 0"/><circle cx="9" cy="9.6" r=".6" fill="${Y}"/><circle cx="15" cy="9.6" r=".6" fill="${Y}"/></svg>`,
+  star:`<svg viewBox="0 0 24 24" fill="#111"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg>`,
+};
+// Timeline (seconds, matches speech)
+const SCENES=[
+  {type:'pill',from:0.10,to:2.60,icon:'check',text:'Пациент нәтижесі'},
+  {type:'bar',from:2.60,to:12.35,icon:'drop',title:'ПРОЦЕДУРАЛАР',cards:[
+    {at:2.77,n:'01',l:'«Королевский<br>коктейль» · 2-курс'},
+    {at:5.99,n:'02',l:'Ботокс фулфейс<br>коррекциясы'}]},
+  {type:'bar',from:12.35,to:28.95,icon:'sparkle',title:'НӘТИЖЕ',cards:[
+    {at:13.43,n:'01',l:'Дақтар<br>кетті'},
+    {at:15.43,n:'02',l:'Әжімдер<br>кетті'},
+    {at:19.23,n:'03',l:'Қас<br>көтерілді'}]},
+  {type:'bar',from:28.95,to:43.25,icon:'face',title:'БОТОКС АЙМАҚТАРЫ',cards:[
+    {at:29.03,n:'01',l:'Қабақ<br>аймағы'},
+    {at:33.85,n:'02',l:'Мұрын<br>аймағы'},
+    {at:38.57,n:'03',l:'Көз<br>айналасы'}]},
+  {type:'pill',from:43.30,to:99,icon:'check',text:'Өте керемет нәтиже'},
+];
+const FADE=0.3, CARD=0.4;
+const clamp=x=>Math.max(0,Math.min(1,x));
+const ease=x=>1-Math.pow(1-x,3);
+function sceneAlpha(s,t){return clamp((t-s.from)/FADE)*clamp((s.to-t)/FADE);}
+window.render=function(t){
+  let h='';
+  for(const s of SCENES){
+    const a=sceneAlpha(s,t); if(a<=0) continue;
+    const dy=(1-ease(clamp((t-s.from)/FADE)))*-14;
+    if(s.type==='pill'){
+      h+=`<div class="pill" style="opacity:${a};transform:translateX(-50%) translateY(${dy}px)">${ICON[s.icon].replace('stroke="#111"','stroke="#111"')}${s.text}</div>`;
+    }else{
+      h+=`<div class="bar" style="opacity:${a};transform:translateY(${dy}px)"><div class="ic">${ICON[s.icon].replaceAll(Y,Y)}</div><div class="tt">${s.title}</div><div class="br">JAUHAR<br>COSMETOLOGY</div></div>`;
+      h+=`<div class="cards">`;
+      for(const c of s.cards){
+        const p=ease(clamp((t-c.at)/CARD));
+        h+=`<div class="card" style="opacity:${p*a};transform:translateY(${(1-p)*18}px)"><div class="n">${c.n}</div><div class="l">${c.l}</div></div>`;
+      }
+      // keep 3-column grid width like the reference when only 2 cards
+      if(s.cards.length===2) h+='';
+      h+=`</div>`;
+    }
+  }
+  document.getElementById('root').innerHTML=h;
+};
+window.render(0);
+</script>
+</body></html>
