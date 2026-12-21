@@ -61,4 +61,9 @@ for i, ln in enumerate(LINES):
         cur = nxt
     out.append(f"Dialogue: 0,{ts(start)},{ts(end)},K,,0,0,0,,{{\\fad(120,120)}}" + " ".join(parts) + "\n")
 
-open(sys.argv[1], "w", encoding="utf-8").write("".join(out))
+txt = "".join(out)
+if len(sys.argv) > 2 and sys.argv[2] == "soft":
+    # small, calm subtitle at the very bottom: white text, blush-rose karaoke fill, thin cocoa outline
+    txt = txt.replace("Style: K,Inter ExtraBold,68,&H000AD6FF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,90,90,330,1",
+                      "Style: K,Inter SemiBold,46,&H00C8B6F6,&H00FFFFFF,&H40363038,&H8C000000,-1,0,0,0,100,100,0.5,0,1,2.6,1.5,2,110,110,120,1")
+open(sys.argv[1], "w", encoding="utf-8").write(txt)
