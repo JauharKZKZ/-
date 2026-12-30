@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: G,MontKZ,62,&HFF000000,&HFF000000,&H50101820,&HFF000000,0,0,0,0,100,100,0,0,1,9,0,2,60,60,340,1
+Style: K,MontKZ,62,&H00FFFFFF,&H00FFFFFF,&H30182028,&H80000000,0,0,0,0,100,100,0,0,1,2.5,0,2,60,60,340,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.10,G,,0,0,0,,{\fad(300,250)\blur14}Бүгін ойлаған процедуралардың\Nбәрін жасап бітірдім
+Dialogue: 1,0:00:00.30,0:00:03.10,K,,0,0,0,,{\fad(300,250)\blur0.6}Бүгін ойлаған процедуралардың\N{\c&H8FDCFF&}бәрін жасап бітірдім
+Dialogue: 0,0:00:03.25,0:00:06.35,G,,0,0,0,,{\fad(300,250)\blur14}Пациенттеріммен биылғы жылдың\Nсоңғы процедураларын аяқтадық
+Dialogue: 1,0:00:03.25,0:00:06.35,K,,0,0,0,,{\fad(300,250)\blur0.6}Пациенттеріммен биылғы жылдың\N{\c&H8FDCFF&}соңғы процедураларын{\c&HFFFFFF&} аяқтадық
+Dialogue: 0,0:00:06.50,0:00:09.10,G,,0,0,0,,{\fad(300,250)\blur14}Олардың жылы алғысын алып,\Nмәз болып тұрмын
+Dialogue: 1,0:00:06.50,0:00:09.10,K,,0,0,0,,{\fad(300,250)\blur0.6}Олардың {\c&H8FDCFF&}жылы алғысын{\c&HFFFFFF&} алып,\Nмәз болып тұрмын
+Dialogue: 0,0:00:09.25,0:00:11.75,G,,0,0,0,,{\fad(300,250)\blur14}Сенімдеріңізге\Nшын жүректен рақмет!
+Dialogue: 1,0:00:09.25,0:00:11.75,K,,0,0,0,,{\fad(300,250)\blur0.6}Сенімдеріңізге\N{\c&H8FDCFF&}шын жүректен рақмет!
+Dialogue: 0,0:00:11.90,0:00:15.20,G,,0,0,0,,{\fad(300,250)\blur14}Биылғы жылды жақсы\Nкөңіл-күймен шығарып саламын!
+Dialogue: 1,0:00:11.90,0:00:15.20,K,,0,0,0,,{\fad(300,250)\blur0.6}Биылғы жылды {\c&H8FDCFF&}жақсы\Nкөңіл-күймен{\c&HFFFFFF&} шығарып саламын!
