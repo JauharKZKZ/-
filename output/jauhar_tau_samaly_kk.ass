@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,68,&H0047B5FF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,90,90,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.92,0:00:02.47,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf60}Қайырлы {\k0}{\kf50}күн!
+Dialogue: 0,0:00:03.15,0:00:04.86,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf53}Бүгін {\k0}{\kf64}Тау самалына {\k0}{\kf53}келіп,
+Dialogue: 0,0:00:04.88,0:00:07.20,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf72}керемет {\k0}{\kf47}сезімде {\k0}{\kf68}отырмын.
+Dialogue: 0,0:00:08.17,0:00:10.35,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf57}Соңғы {\k0}{\kf16}рет {\k0}{\kf25}бала {\k0}{\kf75}кезімізде
+Dialogue: 0,0:00:10.82,0:00:13.38,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf65}Алматыда, {\k5}{\kf58}Медеуге {\k0}{\kf52}сонда {\k0}{\kf32}шыққан {\k0}{\kf44}екенбіз,
+Dialogue: 0,0:00:13.40,0:00:15.08,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf24}бірақ {\k0}{\kf21}мынау {\k0}{\kf47}өзіміздің {\k0}{\kf76}Тау самалында
+Dialogue: 0,0:00:15.10,0:00:16.68,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf60}осындай {\k0}{\kf60}керемет
+Dialogue: 0,0:00:16.70,0:00:19.33,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf42}канатная {\k0}{\kf44}дорога {\k0}{\kf32}барын {\k0}{\kf46}білмейді {\k0}{\kf54}екенмін.
+Dialogue: 0,0:00:20.28,0:00:20.98,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf62}Күшті!
+Dialogue: 0,0:00:21.00,0:00:22.68,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf103}Жаңа жылды {\k0}{\kf61}керемет
+Dialogue: 0,0:00:22.70,0:00:25.54,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf110}көңіл {\k0}{\kf35}күймен {\k0}{\kf37}бастап {\k0}{\kf57}жатырмыз.
+Dialogue: 0,0:00:26.50,0:00:28.44,K,,0,0,0,,{\fad(100,80)}{\k10}{\kf58}Қандай {\k0}{\kf36}әдемі, {\k0}{\kf76}әкесі!
