@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,70,&H0045F2CE,&H00FFFFFF,&H00121A10,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,90,130,430,1
+Style: M,Inter ExtraBold,60,&H00FFFFFF,&H00FFFFFF,&H00121A10,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,2,90,130,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.70,K,,0,0,0,,{\fad(100,80)}{\kf85}Қайырлы {\kf65}таң!
+Dialogue: 0,0:00:01.75,0:00:06.00,K,,0,0,0,,{\fad(100,80)}{\kf120}2027 {\kf125}жылдың {\kf175}басын
+Dialogue: 0,0:00:06.00,0:00:08.25,K,,0,0,0,,{\fad(100,80)}{\kf135}дендросаябақтан {\kf75}бастадық.
+Dialogue: 0,0:00:09.05,0:00:12.15,K,,0,0,0,,{\fad(100,80)}{\kf95}Екеуміз {\k10}{\kf90}қазір {\kf115}ойладық:
+Dialogue: 0,0:00:12.15,0:00:14.75,K,,0,0,0,,{\fad(100,80)}{\kf100}дендросаябақта {\kf25}адам {\kf32}аз {\kf43}шығар {\kf45}деп.
+Dialogue: 0,0:00:15.75,0:00:18.50,K,,0,0,0,,{\fad(100,80)}{\kf50}Бірақ {\kf68}күшті {\kf42}концерт {\kf15}болып {\kf30}жатыр {\kf15}бұл {\kf40}жақта!
+Dialogue: 0,0:00:18.55,0:00:22.60,K,,0,0,0,,{\fad(100,80)}{\kf90}Марафон, {\k95}{\kf60}және {\kf50}адам {\kf35}өте {\kf60}көп,
+Dialogue: 0,0:00:22.90,0:00:25.35,K,,0,0,0,,{\fad(100,80)}{\kf95}мәз {\kf35}болып {\kf55}қаласың {\kf45}көріп.
+Dialogue: 0,0:00:25.90,0:00:28.10,K,,0,0,0,,{\fad(100,80)}{\kf85}Күшті {\kf35}таза {\kf37}ауада {\kf63}жүріп,
+Dialogue: 0,0:00:28.10,0:00:30.55,K,,0,0,0,,{\fad(100,80)}{\kf65}серуендеп {\kf165}қайтамыз.
+Dialogue: 0,0:00:32.45,0:00:36.75,K,,0,0,0,,{\fad(100,80)}{\kf130}2027 {\kf115}жылдың {\kf57}басын {\kf43}қарсы {\kf70}алыңыз!
+Dialogue: 0,0:00:37.20,0:00:42.20,M,,0,0,0,,{\fad(300,300)}Жаңа жылды {\c&H45F2CE&}салауатты\Nөмір салтымен{\c&HFFFFFF&} бастауға\Nниет еттік!
